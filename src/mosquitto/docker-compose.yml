@@ -1,0 +1,77 @@
+version: "3.8"
+
+services:
+  __APP_ID__:
+    # Official Eclipse Mosquitto image (Docker Official
+    # Image, Alpine variant), version-pinned.
+    image: eclipse-mosquitto:2.1.4-alpine
+    container_name: __APP_ID__
+    restart: unless-stopped
+    volumes:
+      # Mosquitto's persistence directory (the image's
+      # declared Volume /mosquitto/data): the persistence
+      # database (mosquitto.db, retained messages and
+      # durable subscriptions) lives here. Mounting the
+      # TOS data folder keeps it across restarts and
+      # upgrades. An empty data folder is safe: the
+      # broker starts empty and creates mosquitto.db on
+      # its first persistence save; the image entrypoint
+      # chowns /mosquitto/data (this folder) to the
+      # image's own mosquitto user (uid/gid 1883) before
+      # exec'ing the broker. Back this folder up with
+      # the rest of the NAS data and keep it private.
+      - /Volume1/DockerAppData/__APP_ID__/data:/mosquitto/data
+    # MQTT port only (1883 inside the container; MQTT
+    # clients connect here). Mosquitto has no web
+    # interface, and no other port is published (the
+    # single-port policy, same as the other apps).
+    ports:
+      - "18149:1883"
+    environment:
+      - TZ=${TZ:-Asia/Shanghai}
+    # The image's default Cmd loads its baked-in
+    # /mosquitto/config/mosquitto.conf (identical to
+    # the image's /mosquitto-no-auth.conf, read from
+    # the pulled image): an unauthenticated MQTT
+    # listener on 1883 plus an unauthenticated
+    # http_api dashboard listener on 9883, and no
+    # persistence, so retained messages would be lost
+    # on restart and the data folder unused. This
+    # package therefore generates its own minimal
+    # config at start (the upstream no-auth MQTT
+    # listener lines, without the dashboard listener,
+    # plus persistence into the TOS data folder and
+    # stdout logging, all upstream-documented options)
+    # and execs the broker with it: only MQTT is
+    # served, there is no web interface, and no
+    # credential of any kind is packaged.
+    # No user: field — the image declares no User and
+    # starts as root by design; its entrypoint chowns
+    # /mosquitto/data and the broker drops privileges
+    # to the image's own mosquitto user, so the package
+    # leaves the image's own user handling alone.
+    # Anonymous access is allowed (authentication off)
+    # and the MQTT protocol is unencrypted, so anyone
+    # who can reach the port can publish and subscribe
+    # to all topics and read retained messages —
+    # trusted LAN only, never expose it to the
+    # internet (see the .lang, disclosed in all 26
+    # languages).
+    command: ["sh", "-c", "printf '%s\\n' 'listener 1883' 'allow_anonymous true' 'persistence true' 'persistence_location /mosquitto/data/' 'log_dest stdout' > /tmp/mosquitto.conf && exec /usr/sbin/mosquitto -c /tmp/mosquitto.conf"]
+    healthcheck:
+      # No built-in HEALTHCHECK in the image config.
+      # The probe uses the image's own mosquitto_pub to
+      # publish one message to the broker: it exits 0
+      # while the broker accepts connections and
+      # non-zero when it cannot connect (both verified
+      # live).
+      test: ["CMD", "mosquitto_pub", "-h", "127.0.0.1", "-p", "1883", "-t", "tos/healthcheck", "-m", "ping"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 60s
+
+x-app-meta:
+  web:
+    port: 18149
+    protocol: http

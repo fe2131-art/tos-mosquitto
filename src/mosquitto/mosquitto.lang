@@ -1,0 +1,137 @@
+# ============================================================
+# Multilingual file for the Eclipse Mosquitto TOS 7 Docker application.
+# File name MUST be: mosquitto.lang
+# 26 languages per guide 8.5.1. Sections not translated are filled
+# with the English text (allowed by guide 9.2 / 8.5.3).
+# __PUBLISHER__ is replaced by tos_pipeline.py at build time.
+# ============================================================
+
+[zh-cn]
+name = "Eclipse Mosquitto"
+auth = "__PUBLISHER__"
+descript = "Eclipse Mosquitto 是 TerraMaster NAS 上的开源 MQTT 消息代理：可发布和订阅主题，并保留消息。基于官方 Eclipse Mosquitto Alpine 容器镜像打包（EPL-2.0 或 BSD-3-Clause），单个容器；持久化数据保存在 TOS 数据文件夹中，请随 NAS 的其他数据一起备份。仅发布 MQTT 端口，没有网页界面。允许匿名访问且协议未加密，任何能访问该端口的人都可以读取和发布所有消息。请仅在可信局域网中使用，切勿暴露到互联网。"
+
+[zh-hk]
+name = "Eclipse Mosquitto"
+auth = "__PUBLISHER__"
+descript = "Eclipse Mosquitto 是 TerraMaster NAS 上的開源 MQTT 訊息代理：可發布和訂閱主題，並保留訊息。基於官方 Eclipse Mosquitto Alpine 容器映像打包（EPL-2.0 或 BSD-3-Clause），單個容器；持久化資料保存在 TOS 資料資料夾中，請隨 NAS 的其他資料一起備份。僅發布 MQTT 連接埠，沒有網頁介面。允許匿名存取且協定未加密，任何能存取該連接埠的人都可以讀取和發布所有訊息。請僅在可信區域網路中使用，切勿暴露到網際網路。"
+
+[en-us]
+name = "Eclipse Mosquitto"
+auth = "__PUBLISHER__"
+descript = "Eclipse Mosquitto is an open-source MQTT message broker for your TerraMaster NAS: publish and subscribe to topics and keep retained messages. Packaged from the official Eclipse Mosquitto Alpine container image (EPL-2.0 OR BSD-3-Clause), a single container; persistent data is stored in the TOS data folder, so back it up with the rest of your NAS data. Only the MQTT port is published and there is no web interface. Anonymous access is allowed and the protocol is unencrypted, so anyone who can reach the port can read and publish all messages. Trusted LAN only, never expose it to the internet."
+
+[ko-kr]
+name = "Eclipse Mosquitto"
+auth = "__PUBLISHER__"
+descript = "Eclipse Mosquitto는 TerraMaster NAS에서 사용하는 오픈소스 MQTT 메시지 브로커로, 주제를 발행하고 구독하며 유지 메시지를 보관할 수 있습니다. 공식 Eclipse Mosquitto Alpine 컨테이너 이미지(EPL-2.0 또는 BSD-3-Clause)로 패키징된 단일 컨테이너이며, 영구 데이터는 TOS 데이터 폴더에 저장되므로 NAS의 다른 데이터와 함께 백업하십시오. MQTT 포트만 게시되며 웹 인터페이스는 없습니다. 익명 접근이 허용되고 프로토콜이 암호화되지 않아 포트에 접근할 수 있는 누구나 모든 메시지를 읽고 발행할 수 있습니다. 신뢰할 수 있는 LAN에서만 사용하고 인터넷에 노출하지 마십시오."
+
+[ja-jp]
+name = "Eclipse Mosquitto"
+auth = "__PUBLISHER__"
+descript = "Eclipse Mosquitto は TerraMaster NAS 上のオープンソースの MQTT メッセージブローカーで、トピックへのパブリッシュ／サブスクライブと保持メッセージの保存ができます。公式 Eclipse Mosquitto Alpine コンテナイメージ（EPL-2.0 または BSD-3-Clause）でパッケージングした単一コンテナで、永続データは TOS データフォルダに保存されるため、NAS の他のデータと一緒にバックアップしてください。公開されるのは MQTT ポートのみで、Web インターフェースはありません。匿名アクセスが許可されプロトコルは暗号化されていないため、ポートに到達できる人は誰でも全メッセージの読み取りと発行ができます。信頼できる LAN 内でのみ使用し、インターネットに公開しないでください。"
+
+[de-de]
+name = "Eclipse Mosquitto"
+auth = "__PUBLISHER__"
+descript = "Eclipse Mosquitto ist ein Open-Source-MQTT-Message-Broker für Ihr TerraMaster NAS: Veröffentlichen und abonnieren Sie Topics und behalten Sie Retained Messages. Gepackt aus dem offiziellen Eclipse-Mosquitto-Alpine-Container-Image (EPL-2.0 ODER BSD-3-Clause), ein einzelner Container; persistente Daten liegen im TOS-Datenordner, sichern Sie ihn mit den übrigen NAS-Daten. Veröffentlicht ist nur der MQTT-Port, es gibt keine Weboberfläche. Anonymer Zugriff ist erlaubt und das Protokoll unverschlüsselt, sodass jeder mit Zugriff auf den Port alle Nachrichten lesen und veröffentlichen kann. Nur in einem vertrauenswürdigen LAN, niemals ins Internet freigeben."
+
+[fr-fr]
+name = "Eclipse Mosquitto"
+auth = "__PUBLISHER__"
+descript = "Eclipse Mosquitto est un broker de messages MQTT open source pour votre NAS TerraMaster : publiez et abonnez-vous à des topics et conservez des messages retenus. Package créé à partir de l'image de conteneur officielle Eclipse Mosquitto Alpine (EPL-2.0 OU BSD-3-Clause), un seul conteneur ; les données persistantes sont stockées dans le dossier de données TOS, sauvegardez-le avec le reste de vos données NAS. Seul le port MQTT est publié et il n'y a pas d'interface Web. L'accès anonyme est autorisé et le protocole n'est pas chiffré, donc toute personne pouvant atteindre le port peut lire et publier tous les messages. Réseau local de confiance uniquement, ne l'exposez jamais à Internet."
+
+[it-it]
+name = "Eclipse Mosquitto"
+auth = "__PUBLISHER__"
+descript = "Eclipse Mosquitto è un broker di messaggi MQTT open source per il tuo NAS TerraMaster: pubblica e sottoscrivi topic e conserva messaggi retained. Pacchetto basato sull'immagine container ufficiale Eclipse Mosquitto Alpine (EPL-2.0 O BSD-3-Clause), un singolo container; i dati persistenti sono archiviati nella cartella dati TOS, quindi eseguine il backup con il resto dei dati del NAS. È pubblicata solo la porta MQTT e non c'è interfaccia Web. L'accesso anonimo è consentito e il protocollo non è cifrato, quindi chiunque possa raggiungere la porta può leggere e pubblicare tutti i messaggi. Solo su LAN fidata, non esporlo mai a Internet."
+
+[es-es]
+name = "Eclipse Mosquitto"
+auth = "__PUBLISHER__"
+descript = "Eclipse Mosquitto es un bróker de mensajes MQTT de código abierto para tu NAS TerraMaster: publica y suscríbete a temas y conserva mensajes retenidos. Empaquetado desde la imagen de contenedor oficial Eclipse Mosquitto Alpine (EPL-2.0 O BSD-3-Clause), un solo contenedor; los datos persistentes se guardan en la carpeta de datos de TOS, así que haz copia de seguridad junto con el resto de tus datos del NAS. Solo se publica el puerto MQTT y no hay interfaz web. Se permite el acceso anónimo y el protocolo no está cifrado, así que cualquiera que pueda llegar al puerto puede leer y publicar todos los mensajes. Solo en una LAN de confianza, nunca lo expongas a Internet."
+
+[hu-hu]
+name = "Eclipse Mosquitto"
+auth = "__PUBLISHER__"
+descript = "Az Eclipse Mosquitto nyílt forráskódú MQTT üzenetközvetítő a TerraMaster NAS-hoz: tegyen közzé és iratkozzon fel témákra, és tartson meg retained üzeneteket. A hivatalos Eclipse Mosquitto Alpine konténerkép (EPL-2.0 VAGY BSD-3-Clause) alapján csomagolva, egyetlen konténer; az állandó adatok a TOS adatmappájában tárolódnak, készítsen róluk biztonsági másolatot a NAS többi adatával együtt. Csak az MQTT-port van közzétéve, webes felület nincs. A névtelen hozzáférés engedélyezett és a protokoll titkosítatlan, így aki eléri a portot, minden üzenetet olvashat és közzétehet. Csak megbízható LAN-on, soha ne tegye ki az internetnek."
+
+[pl-pl]
+name = "Eclipse Mosquitto"
+auth = "__PUBLISHER__"
+descript = "Eclipse Mosquitto to otwartoźródłowy broker komunikatów MQTT dla NAS TerraMaster: publikuj i subskrybuj tematy oraz przechowuj retained messages. Pakiet oparty na oficjalnym obrazie kontenera Eclipse Mosquitto Alpine (EPL-2.0 LUB BSD-3-Clause), jeden kontener; dane trwałe są przechowywane w folderze danych TOS, wykonaj jego kopię zapasową wraz z resztą danych NAS. Publikowany jest tylko port MQTT i nie ma interfejsu WWW. Dostęp anonimowy jest dozwolony, a protokół nie jest szyfrowany, więc każdy, kto może dotrzeć do portu, może czytać i publikować wszystkie komunikaty. Tylko w zaufanej sieci LAN, nigdy nie wystawiaj go do Internetu."
+
+[tr-tr]
+name = "Eclipse Mosquitto"
+auth = "__PUBLISHER__"
+descript = "Eclipse Mosquitto, TerraMaster NAS'ınız için açık kaynaklı bir MQTT mesaj aracısıdır: konulara yayın yapın ve abone olun, retained mesajları saklayın. Resmi Eclipse Mosquitto Alpine kapsayıcı görüntüsünden (EPL-2.0 VEYA BSD-3-Clause) paketlenmiş tek kapsayıcı; kalıcı veriler TOS veri klasöründe saklanır, NAS verilerinizin geri kalanıyla birlikte yedekleyin. Yalnızca MQTT bağlantı noktası yayınlanır ve web arayüzü yoktur. Anonim erişime izin verilir ve protokol şifrelenmemiştir, bu nedenle bağlantı noktasına ulaşabilen herkes tüm mesajları okuyabilir ve yayınlayabilir. Yalnızca güvenilir LAN'da kullanın, asla internete açmayın."
+
+[ru-ru]
+name = "Eclipse Mosquitto"
+auth = "__PUBLISHER__"
+descript = "Eclipse Mosquitto — брокер сообщений MQTT с открытым исходным кодом для вашего NAS TerraMaster: публикуйте сообщения в темы и подписывайтесь на них, храните retained-сообщения. Пакет на основе официального контейнерного образа Eclipse Mosquitto Alpine (EPL-2.0 ИЛИ BSD-3-Clause), один контейнер; постоянные данные хранятся в папке данных TOS, делайте её резервную копию вместе с остальными данными NAS. Публикуется только порт MQTT, веб-интерфейса нет. Анонимный доступ разрешён, а протокол не зашифрован, поэтому любой, кто может достичь порта, может читать и публиковать все сообщения. Только в доверенной локальной сети, никогда не открывайте доступ из интернета."
+
+[pt-pt]
+name = "Eclipse Mosquitto"
+auth = "__PUBLISHER__"
+descript = "O Eclipse Mosquitto é um broker de mensagens MQTT de código aberto para o seu NAS TerraMaster: publique e subscreva tópicos e guarde mensagens retidas. Empacotado a partir da imagem de contentor oficial Eclipse Mosquitto Alpine (EPL-2.0 OU BSD-3-Clause), um único contentor; os dados persistentes são guardados na pasta de dados do TOS, faça cópia de segurança juntamente com o resto dos dados do NAS. Só a porta MQTT é publicada e não há interface Web. O acesso anónimo é permitido e o protocolo não é cifrado, pelo que qualquer pessoa que consiga chegar à porta pode ler e publicar todas as mensagens. Apenas numa LAN de confiança, nunca o exponha à Internet."
+
+[cs-cz]
+name = "Eclipse Mosquitto"
+auth = "__PUBLISHER__"
+descript = "Eclipse Mosquitto je open-source broker zpráv MQTT pro váš NAS TerraMaster: publikujte a odebírejte témata a uchovávejte retained zprávy. Balíček z oficiálního kontejnerového obrazu Eclipse Mosquitto Alpine (EPL-2.0 NEBO BSD-3-Clause), jeden kontejner; trvalá data jsou uložena ve složce dat TOS, zálohujte ji se zbytkem dat NAS. Publikuje se pouze port MQTT a webové rozhraní neexistuje. Anonymní přístup je povolen a protokol není šifrovaný, takže kdokoli, kdo se dostane na port, může číst a publikovat všechny zprávy. Pouze v důvěryhodné síti LAN, nikdy jej nevystavujte internetu."
+
+[da-dk]
+name = "Eclipse Mosquitto"
+auth = "__PUBLISHER__"
+descript = "Eclipse Mosquitto er en open source MQTT-meddelelsesmægler til din TerraMaster NAS: udgiv og abonner på emner og behold retained-meddelelser. Pakket fra det officielle Eclipse Mosquitto Alpine-containerimage (EPL-2.0 ELLER BSD-3-Clause), én container; vedvarende data gemmes i TOS-data-mappen, så sikkerhedskopier den sammen med resten af dine NAS-data. Kun MQTT-porten udgives, og der er ingen webgrænseflade. Anonym adgang er tilladt, og protokollen er ukrypteret, så enhver, der kan nå porten, kan læse og udgive alle meddelelser. Kun på et betroet LAN, udstil den aldrig på internettet."
+
+[nl-nl]
+name = "Eclipse Mosquitto"
+auth = "__PUBLISHER__"
+descript = "Eclipse Mosquitto is een open-source MQTT-berichtenbroker voor uw TerraMaster NAS: publiceer en abonneer op topics en bewaar retained-berichten. Verpakt vanuit de officiële Eclipse Mosquitto Alpine-containerimage (EPL-2.0 OF BSD-3-Clause), één container; persistente gegevens worden opgeslagen in de TOS-gegevensmap, maak er een back-up van samen met de rest van uw NAS-gegevens. Alleen de MQTT-poort wordt gepubliceerd en er is geen webinterface. Anonieme toegang is toegestaan en het protocol is onversleuteld, dus iedereen die de poort kan bereiken, kan alle berichten lezen en publiceren. Alleen op een vertrouwd LAN, stel het nooit bloot aan internet."
+
+[nb-no]
+name = "Eclipse Mosquitto"
+auth = "__PUBLISHER__"
+descript = "Eclipse Mosquitto er en åpen kildekode MQTT-meldingsmegler for TerraMaster NAS-en din: publiser og abonner på emner og behold retained-meldinger. Pakket fra det offisielle Eclipse Mosquitto Alpine-containerbildet (EPL-2.0 ELLER BSD-3-Clause), én container; vedvarende data lagres i TOS-datamappen, så sikkerhetskopier den sammen med resten av NAS-dataene dine. Bare MQTT-porten publiseres, og det finnes ikke noe webgrensesnitt. Anonym tilgang er tillatt og protokollen er ukryptert, så alle som kan nå porten kan lese og publisere alle meldinger. Bare på et pålitelig LAN, eksponer den aldri mot internett."
+
+[sv-se]
+name = "Eclipse Mosquitto"
+auth = "__PUBLISHER__"
+descript = "Eclipse Mosquitto är en MQTT-meddelandemäklare med öppen källkod för din TerraMaster NAS: publicera och prenumerera på ämnen och behåll retained-meddelanden. Paketerad från den officiella Eclipse Mosquitto Alpine-containerbilden (EPL-2.0 ELLER BSD-3-Clause), en enda container; beständiga data lagras i TOS-datamappen, säkerhetskopiera den med resten av dina NAS-data. Endast MQTT-porten publiceras och det finns inget webbgränssnitt. Anonym åtkomst tillåts och protokollet är okrypterat, så alla som kan nå porten kan läsa och publicera alla meddelanden. Endast på ett betrott LAN, exponera den aldrig mot internet."
+
+[el-gr]
+name = "Eclipse Mosquitto"
+auth = "__PUBLISHER__"
+descript = "Το Eclipse Mosquitto είναι ένας μεσίτης μηνυμάτων MQTT ανοιχτού κώδικα για το TerraMaster NAS σας: δημοσιεύστε και εγγραφείτε σε θέματα και διατηρήστε retained μηνύματα. Πακέτο από την επίσημη εικόνα κοντέινερ Eclipse Mosquitto Alpine (EPL-2.0 Ή BSD-3-Clause), ένα κοντέινερ· τα μόνιμα δεδομένα αποθηκεύονται στον φάκελο δεδομένων TOS, δημιουργήστε αντίγραφο ασφαλείας μαζί με τα υπόλοιπα δεδομένα NAS. Δημοσιεύεται μόνο η θύρα MQTT και δεν υπάρχει διεπαφή ιστού. Η ανώνυμη πρόσβαση επιτρέπεται και το πρωτόκολλο δεν είναι κρυπτογραφημένο, οπότε όποιος μπορεί να φτάσει στη θύρα μπορεί να διαβάζει και να δημοσιεύει όλα τα μηνύματα. Μόνο σε αξιόπιστο LAN, μην το εκθέτετε ποτέ στο διαδίκτυο."
+
+[ro-ro]
+name = "Eclipse Mosquitto"
+auth = "__PUBLISHER__"
+descript = "Eclipse Mosquitto este un broker de mesaje MQTT open source pentru NAS-ul dvs. TerraMaster: publicați și abonați-vă la subiecte și păstrați mesaje retained. Pachet din imaginea oficială de container Eclipse Mosquitto Alpine (EPL-2.0 SAU BSD-3-Clause), un singur container; datele persistente sunt stocate în folderul de date TOS, faceți o copie de rezervă împreună cu restul datelor NAS. Este publicat doar portul MQTT și nu există interfață Web. Accesul anonim este permis și protocolul nu este criptat, astfel încât oricine poate ajunge la port poate citi și publica toate mesajele. Doar într-o rețea LAN de încredere, nu îl expuneți niciodată la internet."
+
+[th-th]
+name = "Eclipse Mosquitto"
+auth = "__PUBLISHER__"
+descript = "Eclipse Mosquitto เป็นตัวกลางข้อความ MQTT แบบโอเพนซอร์สสำหรับ NAS TerraMaster ของคุณ: เผยแพร่และสมัครรับหัวข้อและเก็บข้อความ retained ไว้ แพ็กเกจจากอิมเมจคอนเทนเนอร์ Eclipse Mosquitto Alpine อย่างเป็นทางการ (EPL-2.0 หรือ BSD-3-Clause) คอนเทนเนอร์เดียว ข้อมูลถาวรถูกจัดเก็บในโฟลเดอร์ข้อมูล TOS โปรดสำรองข้อมูลพร้อมกับข้อมูล NAS อื่น ๆ เผยแพร่เฉพาะพอร์ต MQTT และไม่มีอินเทอร์เฟซเว็บ อนุญาตการเข้าถึงแบบไม่ระบุตัวตนและโปรโตคอลไม่ได้เข้ารหัส ดังนั้นใครก็ตามที่เข้าถึงพอร์ตได้สามารถอ่านและเผยแพร่ข้อความทั้งหมดได้ ใช้เฉพาะใน LAN ที่เชื่อถือได้เท่านั้น อย่าเปิดเผยต่ออินเทอร์เน็ต"
+
+[vi-vn]
+name = "Eclipse Mosquitto"
+auth = "__PUBLISHER__"
+descript = "Eclipse Mosquitto là trình môi giới tin nhắn MQTT mã nguồn mở cho NAS TerraMaster của bạn: xuất bản và đăng ký các chủ đề và giữ tin nhắn retained. Đóng gói từ hình ảnh vùng chứa Eclipse Mosquitto Alpine chính thức (EPL-2.0 HOẶC BSD-3-Clause), một vùng chứa duy nhất; dữ liệu bền vững được lưu trong thư mục dữ liệu TOS, hãy sao lưu cùng với phần còn lại của dữ liệu NAS. Chỉ cổng MQTT được xuất bản và không có giao diện Web. Truy cập ẩn danh được phép và giao thức không được mã hóa, vì vậy bất kỳ ai có thể truy cập cổng đều có thể đọc và xuất bản mọi tin nhắn. Chỉ dùng trong LAN đáng tin cậy, không bao giờ để lộ ra internet."
+
+[id-id]
+name = "Eclipse Mosquitto"
+auth = "__PUBLISHER__"
+descript = "Eclipse Mosquitto adalah broker pesan MQTT sumber terbuka untuk NAS TerraMaster Anda: terbitkan dan berlangganan topik dan simpan pesan retained. Dikemas dari image kontainer Eclipse Mosquitto Alpine resmi (EPL-2.0 ATAU BSD-3-Clause), satu kontainer; data persisten disimpan di folder data TOS, cadangkan bersama data NAS lainnya. Hanya port MQTT yang diterbitkan dan tidak ada antarmuka Web. Akses anonim diizinkan dan protokol tidak terenkripsi, jadi siapa pun yang dapat menjangkau port dapat membaca dan menerbitkan semua pesan. Hanya di LAN tepercaya, jangan pernah mengeksposnya ke internet."
+
+[ar-sa]
+name = "Eclipse Mosquitto"
+auth = "__PUBLISHER__"
+descript = "Eclipse Mosquitto هو وسيط رسائل MQTT مفتوح المصدر لجهاز TerraMaster NAS الخاص بك: انشر واشترك في المواضيع واحتفظ بالرسائل المحتجزة. مُعبأ من صورة حاوية Eclipse Mosquitto Alpine الرسمية (EPL-2.0 أو BSD-3-Clause)، حاوية واحدة؛ تُخزن البيانات الدائمة في مجلد بيانات TOS، فانسخه احتياطيًا مع بقية بيانات NAS. يُنشر منفذ MQTT فقط ولا توجد واجهة ويب. يُسمح بالوصول المجهول والبروتوكول غير مشفر، لذا يمكن لأي شخص يصل إلى المنفذ قراءة جميع الرسائل ونشرها. على شبكة LAN موثوقة فقط، ولا تعرّضه للإنترنت أبدًا."
+
+[he-il]
+name = "Eclipse Mosquitto"
+auth = "__PUBLISHER__"
+descript = "Eclipse Mosquitto הוא מתווך הודעות MQTT בקוד פתוח עבור ה-NAS של TerraMaster: פרסמו והירשמו לנושאים ושמרו הודעות retained. ארוז מתמונת המכולה הרשמית Eclipse Mosquitto Alpine (EPL-2.0 או BSD-3-Clause), מכולה אחת; נתונים קבועים נשמרים בתיקיית הנתונים של TOS, גבה אותה עם שאר נתוני ה-NAS. רק פורט ה-MQTT מפורסם ואין ממשק אינטרנט. גישה אנונימית מותרת והפרוטוקול אינו מוצפן, כך שכל מי שיכול להגיע לפורט יכול לקרוא ולפרסם את כל ההודעות. רק ברשת LAN מהימנה, לעולם אל תחשוף אותו לאינטרנט."
