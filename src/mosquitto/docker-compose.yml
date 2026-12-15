@@ -6,20 +6,22 @@ services:
     # Image, Alpine variant), version-pinned.
     image: eclipse-mosquitto:2.1.4-alpine
     container_name: __APP_ID__
+    # Non-root (V1 remediation 2026-12-14): runs as 1000:1000.
+    user: "1000:1000"
     restart: unless-stopped
+    # Mosquitto's persistence directory (the image's
+    # declared Volume /mosquitto/data): the persistence
+    # database (mosquitto.db, retained messages and
+    # durable subscriptions) lives here. Mounting the
+    # TOS data folder keeps it across restarts and
+    # upgrades. An empty data folder is safe: the
+    # broker starts empty and creates mosquitto.db on
+    # its first persistence save; the image entrypoint
+    # chowns /mosquitto/data (this folder) to the
+    # image's own mosquitto user (uid/gid 1883) before
+    # exec'ing the broker. Back this folder up with
+    # the rest of the NAS data and keep it private.
     volumes:
-      # Mosquitto's persistence directory (the image's
-      # declared Volume /mosquitto/data): the persistence
-      # database (mosquitto.db, retained messages and
-      # durable subscriptions) lives here. Mounting the
-      # TOS data folder keeps it across restarts and
-      # upgrades. An empty data folder is safe: the
-      # broker starts empty and creates mosquitto.db on
-      # its first persistence save; the image entrypoint
-      # chowns /mosquitto/data (this folder) to the
-      # image's own mosquitto user (uid/gid 1883) before
-      # exec'ing the broker. Back this folder up with
-      # the rest of the NAS data and keep it private.
       - /Volume1/DockerAppData/__APP_ID__/data:/mosquitto/data
     # MQTT port only (1883 inside the container; MQTT
     # clients connect here). Mosquitto has no web
@@ -45,7 +47,7 @@ services:
     # and execs the broker with it: only MQTT is
     # served, there is no web interface, and no
     # credential of any kind is packaged.
-    # No user: field — the image declares no User and
+    # V1 remediation 2026-12-14: user: now set explicitly in this file (previously no user field) — the image declares no User and
     # starts as root by design; its entrypoint chowns
     # /mosquitto/data and the broker drops privileges
     # to the image's own mosquitto user, so the package
